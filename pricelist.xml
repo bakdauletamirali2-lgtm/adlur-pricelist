@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<kaspi_catalog xmlns="kaspiShopping" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" date="30.11.2026 18:16" xsi:schemaLocation="kaspiShopping http://kaspi.kz/kaspishopping.xsd">
+<kaspi_catalog xmlns="kaspiShopping" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" date="01.12.2026 10:19" xsi:schemaLocation="kaspiShopping http://kaspi.kz/kaspishopping.xsd">
   <company>Adlur</company>
   <merchantid>5557024</merchantid>
   <offers>
@@ -20,7 +20,7 @@
     <offer sku="314134454">
       <model>Adlur GF-01 щипцы гофрированные 45Вт</model>
       <availabilities>
-        <availability available="yes" storeId="PP1" stockCount="33" preOrder="0" />
+        <availability available="yes" storeId="PP1" stockCount="30" preOrder="0" />
       </availabilities>
       <price>3999</price>
     </offer>
@@ -55,7 +55,7 @@
     <offer sku="457632442">
       <model>Adlur TY-001 5 В</model>
       <availabilities>
-        <availability available="yes" storeId="PP1" stockCount="92" preOrder="0" />
+        <availability available="yes" storeId="PP1" stockCount="91" preOrder="0" />
       </availabilities>
       <price>4999</price>
     </offer>
@@ -76,91 +76,91 @@
     <offer sku="637157099">
       <model>Adlur YF-001 расческа-выпрямитель 27Вт</model>
       <availabilities>
-        <availability available="yes" storeId="PP1" stockCount="300" preOrder="15" />
+        <availability available="yes" storeId="PP1" stockCount="299" preOrder="15" />
       </availabilities>
       <price>4999</price>
     </offer>
     <offer sku="070183989">
       <model>Adlur YL-01 утюжок</model>
       <availabilities>
-        <availability available="yes" storeId="PP1" stockCount="8" preOrder="0" />
+        <availability available="no" storeId="PP1" stockCount="0" preOrder="0" />
       </availabilities>
       <price>4999</price>
     </offer>
     <offer sku="598630046">
       <model>Adlur YS-001 утюжок</model>
       <availabilities>
-        <availability available="yes" storeId="PP1" stockCount="50" preOrder="5" />
+        <availability available="yes" storeId="PP1" stockCount="40" preOrder="5" />
       </availabilities>
       <price>4999</price>
     </offer>
     <offer sku="840749190">
       <model>Adlur Z-001 серый</model>
       <availabilities>
-        <availability available="yes" storeId="PP1" stockCount="82" preOrder="15" />
+        <availability available="yes" storeId="PP1" stockCount="81" preOrder="15" />
       </availabilities>
       <price>9999</price>
     </offer>
     <offer sku="755498789">
       <model>Adlur Электробрашинг YD-001 мультистайлер 38 мм</model>
       <availabilities>
-        <availability available="yes" storeId="PP1" stockCount="179" preOrder="0" />
+        <availability available="yes" storeId="PP1" stockCount="173" preOrder="0" />
       </availabilities>
       <price>9999</price>
     </offer>
     <offer sku="179761395">
       <model>Adlur брашинг, расческа-щетка, щетка-массажер 24x7 см, 22,5x4 см, 22,5x4,5 см, 25x8,5 см</model>
       <availabilities>
-        <availability available="yes" storeId="PP1" stockCount="246" preOrder="0" />
+        <availability available="yes" storeId="PP1" stockCount="244" preOrder="0" />
       </availabilities>
       <price>2999</price>
     </offer>
     <offer sku="572831507">
       <model>Adlur веник с совком 4в1 M-002 106 см</model>
       <availabilities>
-        <availability available="yes" storeId="PP1" stockCount="20" preOrder="0" />
+        <availability available="yes" storeId="PP1" stockCount="18" preOrder="0" />
       </availabilities>
       <price>4999</price>
     </offer>
     <offer sku="059592344">
       <model>Adlur венчик AE-001 мешалка для теста 1 шт, нержавеющая сталь</model>
       <availabilities>
-        <availability available="yes" storeId="PP1" stockCount="200" preOrder="0" />
+        <availability available="yes" storeId="PP1" stockCount="195" preOrder="0" />
       </availabilities>
       <price>790</price>
     </offer>
     <offer sku="625524939">
       <model>Adlur вешалка настенная FD-001 55х3 см, металл</model>
       <availabilities>
-        <availability available="yes" storeId="PP1" stockCount="176" preOrder="12" />
+        <availability available="yes" storeId="PP1" stockCount="174" preOrder="12" />
       </availabilities>
       <price>3699</price>
     </offer>
     <offer sku="183366151">
       <model>Adlur губка QP-001 1 шт, пластик, поролон</model>
       <availabilities>
-        <availability available="yes" storeId="PP1" stockCount="129" preOrder="0" />
+        <availability available="yes" storeId="PP1" stockCount="127" preOrder="0" />
       </availabilities>
       <price>650</price>
     </offer>
     <offer sku="294507498">
       <model>Adlur декоративный коврик 40x120 см, Набор кухонных ковриков прямоугольная</model>
       <availabilities>
-        <availability available="yes" storeId="PP1" stockCount="183" preOrder="0" />
+        <availability available="yes" storeId="PP1" stockCount="178" preOrder="0" />
       </availabilities>
       <price>4990</price>
     </offer>
     <offer sku="409582644">
       <model>Adlur декоративный светильник 16 цветов с пультом, акрил</model>
       <availabilities>
-        <availability available="yes" storeId="PP1" stockCount="87" preOrder="0" />
+        <availability available="yes" storeId="PP1" stockCount="82" preOrder="0" />
       </availabilities>
       <price>1990</price>
     </offer>
     <offer sku="906805955">
       <model>Adlur декоративный светильник TW-001, пластик</model>
       <availabilities>
-        <availability available="yes" storeId="PP1" stockCount="179" preOrder="0" />
+        <availability available="yes" storeId="PP1" stockCount="178" preOrder="0" />
       </availabilities>
       <price>799</price>
     </offer>
@@ -174,7 +174,7 @@
     <offer sku="917614732">
       <model>Adlur держатель FP-001 1 шт, алюминий</model>
       <availabilities>
-        <availability available="yes" storeId="PP1" stockCount="57" preOrder="0" />
+        <availability available="yes" storeId="PP1" stockCount="56" preOrder="0" />
       </availabilities>
       <price>1999</price>
     </offer>
@@ -188,7 +188,7 @@
     <offer sku="652121510">
       <model>Adlur для овощей и фруктов EW-001, лезвие: нержавеющая сталь 1 шт</model>
       <availabilities>
-        <availability available="yes" storeId="PP1" stockCount="129" preOrder="0" />
+        <availability available="yes" storeId="PP1" stockCount="128" preOrder="0" />
       </availabilities>
       <price>999</price>
     </offer>
@@ -230,7 +230,7 @@
     <offer sku="357557718">
       <model>Adlur комплект для уборки 4в 1 X-001, черный</model>
       <availabilities>
-        <availability available="yes" storeId="PP1" stockCount="13" preOrder="0" />
+        <availability available="yes" storeId="PP1" stockCount="12" preOrder="0" />
       </availabilities>
       <price>6999</price>
     </offer>
@@ -251,42 +251,42 @@
     <offer sku="061180989">
       <model>Adlur комплект ковриков UU-001 120x50 см, вспененный ПВХ</model>
       <availabilities>
-        <availability available="yes" storeId="PP1" stockCount="196" preOrder="0" />
+        <availability available="yes" storeId="PP1" stockCount="194" preOrder="0" />
       </availabilities>
       <price>4999</price>
     </offer>
     <offer sku="484097516">
       <model>Adlur комплект ковриков V-001 120x50 см, вспененный ПВХ</model>
       <availabilities>
-        <availability available="yes" storeId="PP1" stockCount="104" preOrder="0" />
+        <availability available="yes" storeId="PP1" stockCount="100" preOrder="0" />
       </availabilities>
       <price>4999</price>
     </offer>
     <offer sku="762048136">
       <model>Adlur комплект ковриков W-001 120x50 см, вспененный ПВХ</model>
       <availabilities>
-        <availability available="yes" storeId="PP1" stockCount="82" preOrder="0" />
+        <availability available="yes" storeId="PP1" stockCount="81" preOrder="0" />
       </availabilities>
       <price>4999</price>
     </offer>
     <offer sku="666822940">
       <model>Adlur контейнер mini 6.2x6.2x2.5 см, пластик</model>
       <availabilities>
-        <availability available="yes" storeId="PP1" stockCount="280" preOrder="0" />
+        <availability available="yes" storeId="PP1" stockCount="274" preOrder="0" />
       </availabilities>
       <price>690</price>
     </offer>
     <offer sku="370947206">
       <model>Adlur лейка для душа (без шланга) MI-001, абс-пластик</model>
       <availabilities>
-        <availability available="yes" storeId="PP1" stockCount="143" preOrder="0" />
+        <availability available="yes" storeId="PP1" stockCount="142" preOrder="0" />
       </availabilities>
       <price>2999</price>
     </offer>
     <offer sku="067424177">
       <model>Adlur лейка для душа (шланг в комплекте) MB-01, абс-пластик</model>
       <availabilities>
-        <availability available="yes" storeId="PP1" stockCount="408" preOrder="10" />
+        <availability available="yes" storeId="PP1" stockCount="407" preOrder="10" />
       </availabilities>
       <price>3999</price>
     </offer>
@@ -314,14 +314,14 @@
     <offer sku="410126344">
       <model>Adlur набор для тела, универсальное черный 2 шт</model>
       <availabilities>
-        <availability available="yes" storeId="PP1" stockCount="176" preOrder="0" />
+        <availability available="yes" storeId="PP1" stockCount="174" preOrder="0" />
       </availabilities>
       <price>2990</price>
     </offer>
     <offer sku="837918041">
       <model>Adlur набор мисок CCV-001 9 шт, нержавеющая сталь</model>
       <availabilities>
-        <availability available="yes" storeId="PP1" stockCount="158" preOrder="0" />
+        <availability available="yes" storeId="PP1" stockCount="157" preOrder="0" />
       </availabilities>
       <price>9999</price>
     </offer>
@@ -335,7 +335,7 @@
     <offer sku="127895532">
       <model>Adlur ночник T-001, пластик</model>
       <availabilities>
-        <availability available="yes" storeId="PP1" stockCount="175" preOrder="0" />
+        <availability available="yes" storeId="PP1" stockCount="169" preOrder="0" />
       </availabilities>
       <price>999</price>
     </offer>
@@ -377,21 +377,21 @@
     <offer sku="835047842">
       <model>Adlur органайзер SD-001, нержавеющая сталь</model>
       <availabilities>
-        <availability available="yes" storeId="PP1" stockCount="99" preOrder="0" />
+        <availability available="yes" storeId="PP1" stockCount="97" preOrder="0" />
       </availabilities>
       <price>4999</price>
     </offer>
     <offer sku="657865038">
       <model>Adlur органайзер пластик</model>
       <availabilities>
-        <availability available="yes" storeId="PP1" stockCount="85" preOrder="0" />
+        <availability available="yes" storeId="PP1" stockCount="84" preOrder="0" />
       </availabilities>
       <price>1490</price>
     </offer>
     <offer sku="897796027">
       <model>Adlur органайзер раздвижной 25x9x10 см, пластик</model>
       <availabilities>
-        <availability available="yes" storeId="PP1" stockCount="44" preOrder="0" />
+        <availability available="yes" storeId="PP1" stockCount="39" preOrder="0" />
       </availabilities>
       <price>1490</price>
     </offer>
@@ -412,7 +412,7 @@
     <offer sku="471958164">
       <model>Adlur подставка для ноутбука подставка EQ-001</model>
       <availabilities>
-        <availability available="yes" storeId="PP1" stockCount="190" preOrder="0" />
+        <availability available="yes" storeId="PP1" stockCount="185" preOrder="0" />
       </availabilities>
       <price>4990</price>
     </offer>
@@ -475,7 +475,7 @@
     <offer sku="802184858">
       <model>Adlur придверный коврик 60x90 см, VV-001 VV-001</model>
       <availabilities>
-        <availability available="yes" storeId="PP1" stockCount="266" preOrder="0" />
+        <availability available="yes" storeId="PP1" stockCount="265" preOrder="0" />
       </availabilities>
       <price>4990</price>
     </offer>
@@ -496,7 +496,7 @@
     <offer sku="259902861">
       <model>Adlur терка OS-001 1 шт, нержавеющая сталь, пластик, полипропилен</model>
       <availabilities>
-        <availability available="yes" storeId="PP1" stockCount="189" preOrder="0" />
+        <availability available="yes" storeId="PP1" stockCount="184" preOrder="0" />
       </availabilities>
       <price>890</price>
     </offer>
@@ -510,7 +510,7 @@
     <offer sku="959270007">
       <model>Adlur тесак DB-001 нож-топорик DB-001, лезвие: нержавеющая сталь 1 шт</model>
       <availabilities>
-        <availability available="yes" storeId="PP1" stockCount="127" preOrder="0" />
+        <availability available="yes" storeId="PP1" stockCount="126" preOrder="0" />
       </availabilities>
       <price>2699</price>
     </offer>
@@ -538,28 +538,28 @@
     <offer sku="559662332">
       <model>Adlur триммер для интимных зон, универсальное N-001 для интимных зон</model>
       <availabilities>
-        <availability available="yes" storeId="PP1" stockCount="140" preOrder="0" />
+        <availability available="yes" storeId="PP1" stockCount="138" preOrder="0" />
       </availabilities>
       <price>9999</price>
     </offer>
     <offer sku="678735065">
       <model>Adlur триммер для стрижки Baby's L-001</model>
       <availabilities>
-        <availability available="yes" storeId="PP1" stockCount="54" preOrder="0" />
+        <availability available="yes" storeId="PP1" stockCount="53" preOrder="0" />
       </availabilities>
       <price>7999</price>
     </offer>
     <offer sku="859122152">
       <model>Adlur тряпка D-001 50 шт, микрофибра</model>
       <availabilities>
-        <availability available="yes" storeId="PP1" stockCount="93" preOrder="0" />
+        <availability available="yes" storeId="PP1" stockCount="92" preOrder="0" />
       </availabilities>
       <price>2890</price>
     </offer>
     <offer sku="544708972">
       <model>Adlur универсальный 2в1 : ножница-нож CV-001, лезвие: нержавеющая сталь 1 шт</model>
       <availabilities>
-        <availability available="yes" storeId="PP1" stockCount="26" preOrder="0" />
+        <availability available="yes" storeId="PP1" stockCount="25" preOrder="0" />
       </availabilities>
       <price>2499</price>
     </offer>
@@ -580,7 +580,7 @@
     <offer sku="799607896">
       <model>Adlur щетка JB-001 1 шт, нейлон, резина, пластик</model>
       <availabilities>
-        <availability available="yes" storeId="PP1" stockCount="100" preOrder="0" />
+        <availability available="yes" storeId="PP1" stockCount="98" preOrder="0" />
       </availabilities>
       <price>999</price>
     </offer>
@@ -594,7 +594,7 @@
     <offer sku="108191502">
       <model>Adlur щетка ZM-001 1 шт, нержавеющая сталь</model>
       <availabilities>
-        <availability available="yes" storeId="PP1" stockCount="90" preOrder="0" />
+        <availability available="yes" storeId="PP1" stockCount="85" preOrder="0" />
       </availabilities>
       <price>990</price>
     </offer>
@@ -643,35 +643,35 @@
     <offer sku="453345987">
       <model>Бутылочка Adlur стеклянная 240 мл коричневый</model>
       <availabilities>
-        <availability available="yes" storeId="PP1" stockCount="61" preOrder="0" />
+        <availability available="yes" storeId="PP1" stockCount="59" preOrder="0" />
       </availabilities>
       <price>2990</price>
     </offer>
     <offer sku="317149364">
       <model>Ведро SQ-001 10 л</model>
       <availabilities>
-        <availability available="yes" storeId="PP1" stockCount="84" preOrder="0" />
+        <availability available="yes" storeId="PP1" stockCount="81" preOrder="0" />
       </availabilities>
       <price>3499</price>
     </offer>
     <offer sku="025786043">
       <model>Вешалка напольная Adlur 025786043, дерево, 40x167 см, коричневый</model>
       <availabilities>
-        <availability available="yes" storeId="PP1" stockCount="259" preOrder="2" />
+        <availability available="yes" storeId="PP1" stockCount="258" preOrder="2" />
       </availabilities>
       <price>19990</price>
     </offer>
     <offer sku="538345034">
       <model>Вешалка напольная Adlur DD-001, дерево, 42x175 см, коричневый</model>
       <availabilities>
-        <availability available="yes" storeId="PP1" stockCount="165" preOrder="0" />
+        <availability available="yes" storeId="PP1" stockCount="164" preOrder="0" />
       </availabilities>
       <price>8990</price>
     </offer>
     <offer sku="364251200">
       <model>Вешалка напольная Adlur Inf-09, металл, мрамор, 32x170 см, золотистый</model>
       <availabilities>
-        <availability available="yes" storeId="PP1" stockCount="200" preOrder="12" />
+        <availability available="yes" storeId="PP1" stockCount="197" preOrder="12" />
       </availabilities>
       <price>8990</price>
     </offer>
@@ -692,14 +692,14 @@
     <offer sku="440558731">
       <model>Дуршлаг Adlur S-001 18 см пластик, 0.85 л 1 шт</model>
       <availabilities>
-        <availability available="yes" storeId="PP1" stockCount="362" preOrder="0" />
+        <availability available="yes" storeId="PP1" stockCount="361" preOrder="0" />
       </availabilities>
       <price>1490</price>
     </offer>
     <offer sku="036142439">
       <model>Журнальный столик Adlur 036142439, 40х40x47 см, коричневый</model>
       <availabilities>
-        <availability available="yes" storeId="PP1" stockCount="242" preOrder="0" />
+        <availability available="yes" storeId="PP1" stockCount="241" preOrder="0" />
       </availabilities>
       <price>7999</price>
     </offer>
@@ -741,14 +741,14 @@
     <offer sku="783204830">
       <model>Многофункциональный штатив Adlur VS-001 черный</model>
       <availabilities>
-        <availability available="yes" storeId="PP1" stockCount="71" preOrder="0" />
+        <availability available="yes" storeId="PP1" stockCount="67" preOrder="0" />
       </availabilities>
       <price>3690</price>
     </offer>
     <offer sku="501326082">
       <model>Многофункциональный штатив Adlur с ИИ черный</model>
       <availabilities>
-        <availability available="yes" storeId="PP1" stockCount="92" preOrder="0" />
+        <availability available="yes" storeId="PP1" stockCount="87" preOrder="0" />
       </availabilities>
       <price>9990</price>
     </offer>
@@ -769,7 +769,7 @@
     <offer sku="318168318">
       <model>Набор Adlur WQ-001 пластик голубой, желтый</model>
       <availabilities>
-        <availability available="yes" storeId="PP1" stockCount="180" preOrder="0" />
+        <availability available="yes" storeId="PP1" stockCount="179" preOrder="0" />
       </availabilities>
       <price>4499</price>
     </offer>
@@ -818,42 +818,42 @@
     <offer sku="903012406">
       <model>Пипидастр JH-01 7 шт, металл, микрофибра, вискоза</model>
       <availabilities>
-        <availability available="yes" storeId="PP1" stockCount="11" preOrder="0" />
+        <availability available="yes" storeId="PP1" stockCount="9" preOrder="0" />
       </availabilities>
       <price>4990</price>
     </offer>
     <offer sku="427553197">
       <model>Подставка универсальная Adlur металл, 90x26x18 см</model>
       <availabilities>
-        <availability available="yes" storeId="PP1" stockCount="20" preOrder="0" />
+        <availability available="yes" storeId="PP1" stockCount="15" preOrder="0" />
       </availabilities>
       <price>8990</price>
     </offer>
     <offer sku="250516997">
       <model>Поильник с трубочкой Adlur N-001, 300 мл, пластик/силикон</model>
       <availabilities>
-        <availability available="yes" storeId="PP1" stockCount="82" preOrder="0" />
+        <availability available="yes" storeId="PP1" stockCount="77" preOrder="0" />
       </availabilities>
       <price>2599</price>
     </offer>
     <offer sku="024104421">
       <model>Поильник с трубочкой Adlur PPSU QQ-001, 300 мл, поливинилсульфон, полипропилен, силикон</model>
       <availabilities>
-        <availability available="yes" storeId="PP1" stockCount="56" preOrder="0" />
+        <availability available="yes" storeId="PP1" stockCount="55" preOrder="0" />
       </availabilities>
       <price>3490</price>
     </offer>
     <offer sku="844075027">
       <model>Поильник с трубочкой Adlur Q-001, 300 мл, пластик/силикон</model>
       <availabilities>
-        <availability available="yes" storeId="PP1" stockCount="193" preOrder="0" />
+        <availability available="yes" storeId="PP1" stockCount="191" preOrder="0" />
       </availabilities>
       <price>2599</price>
     </offer>
     <offer sku="888359048">
       <model>Полка Adlur Shelf, 30х17x35 см, белый</model>
       <availabilities>
-        <availability available="yes" storeId="PP1" stockCount="8" preOrder="0" />
+        <availability available="yes" storeId="PP1" stockCount="3" preOrder="0" />
       </availabilities>
       <price>4990</price>
     </offer>
@@ -881,7 +881,7 @@
     <offer sku="468839736">
       <model>Сетевой фильтр LL-001 3 м</model>
       <availabilities>
-        <availability available="yes" storeId="PP1" stockCount="58" preOrder="0" />
+        <availability available="yes" storeId="PP1" stockCount="55" preOrder="0" />
       </availabilities>
       <price>3290</price>
     </offer>
@@ -916,14 +916,14 @@
     <offer sku="544394687">
       <model>Термокружка Adlur O-001 0.45 л молочный</model>
       <availabilities>
-        <availability available="yes" storeId="PP1" stockCount="79" preOrder="0" />
+        <availability available="yes" storeId="PP1" stockCount="78" preOrder="0" />
       </availabilities>
       <price>2240</price>
     </offer>
     <offer sku="925426426">
       <model>Термокружка Adlur OJ-001 0.45 л коричневый</model>
       <availabilities>
-        <availability available="yes" storeId="PP1" stockCount="243" preOrder="0" />
+        <availability available="yes" storeId="PP1" stockCount="241" preOrder="0" />
       </availabilities>
       <price>2240</price>
     </offer>
@@ -951,7 +951,7 @@
     <offer sku="612970797">
       <model>Уличный светильник Adlur IG-001 4.6 см</model>
       <availabilities>
-        <availability available="yes" storeId="PP1" stockCount="132" preOrder="0" />
+        <availability available="yes" storeId="PP1" stockCount="130" preOrder="0" />
       </availabilities>
       <price>2499</price>
     </offer>
