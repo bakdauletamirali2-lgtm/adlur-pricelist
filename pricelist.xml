@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<kaspi_catalog xmlns="kaspiShopping" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" date="01.12.2026 11:04" xsi:schemaLocation="kaspiShopping http://kaspi.kz/kaspishopping.xsd">
+<kaspi_catalog xmlns="kaspiShopping" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" date="01.12.2026 11:20" xsi:schemaLocation="kaspiShopping http://kaspi.kz/kaspishopping.xsd">
   <company>Adlur</company>
   <merchantid>5557024</merchantid>
   <offers>
@@ -104,7 +104,7 @@
     <offer sku="755498789">
       <model>Adlur Электробрашинг YD-001 мультистайлер 38 мм</model>
       <availabilities>
-        <availability available="yes" storeId="PP1" stockCount="173" preOrder="0" />
+        <availability available="yes" storeId="PP1" stockCount="172" preOrder="0" />
       </availabilities>
       <price>9999</price>
     </offer>
@@ -174,7 +174,7 @@
     <offer sku="917614732">
       <model>Adlur держатель FP-001 1 шт, алюминий</model>
       <availabilities>
-        <availability available="yes" storeId="PP1" stockCount="56" preOrder="0" />
+        <availability available="yes" storeId="PP1" stockCount="55" preOrder="0" />
       </availabilities>
       <price>1999</price>
     </offer>
@@ -923,7 +923,7 @@
     <offer sku="925426426">
       <model>Термокружка Adlur OJ-001 0.45 л коричневый</model>
       <availabilities>
-        <availability available="yes" storeId="PP1" stockCount="241" preOrder="0" />
+        <availability available="yes" storeId="PP1" stockCount="240" preOrder="0" />
       </availabilities>
       <price>2240</price>
     </offer>
