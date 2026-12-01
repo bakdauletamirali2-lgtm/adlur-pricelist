@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<kaspi_catalog xmlns="kaspiShopping" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" date="01.12.2026 10:19" xsi:schemaLocation="kaspiShopping http://kaspi.kz/kaspishopping.xsd">
+<kaspi_catalog xmlns="kaspiShopping" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" date="01.12.2026 10:34" xsi:schemaLocation="kaspiShopping http://kaspi.kz/kaspishopping.xsd">
   <company>Adlur</company>
   <merchantid>5557024</merchantid>
   <offers>
@@ -671,7 +671,7 @@
     <offer sku="364251200">
       <model>Вешалка напольная Adlur Inf-09, металл, мрамор, 32x170 см, золотистый</model>
       <availabilities>
-        <availability available="yes" storeId="PP1" stockCount="197" preOrder="12" />
+        <availability available="yes" storeId="PP1" stockCount="198" preOrder="12" />
       </availabilities>
       <price>8990</price>
     </offer>
@@ -741,7 +741,7 @@
     <offer sku="783204830">
       <model>Многофункциональный штатив Adlur VS-001 черный</model>
       <availabilities>
-        <availability available="yes" storeId="PP1" stockCount="67" preOrder="0" />
+        <availability available="yes" storeId="PP1" stockCount="66" preOrder="0" />
       </availabilities>
       <price>3690</price>
     </offer>
@@ -846,7 +846,7 @@
     <offer sku="844075027">
       <model>Поильник с трубочкой Adlur Q-001, 300 мл, пластик/силикон</model>
       <availabilities>
-        <availability available="yes" storeId="PP1" stockCount="191" preOrder="0" />
+        <availability available="yes" storeId="PP1" stockCount="190" preOrder="0" />
       </availabilities>
       <price>2599</price>
     </offer>
@@ -916,7 +916,7 @@
     <offer sku="544394687">
       <model>Термокружка Adlur O-001 0.45 л молочный</model>
       <availabilities>
-        <availability available="yes" storeId="PP1" stockCount="78" preOrder="0" />
+        <availability available="yes" storeId="PP1" stockCount="77" preOrder="0" />
       </availabilities>
       <price>2240</price>
     </offer>
