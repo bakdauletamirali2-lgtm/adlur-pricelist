@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<kaspi_catalog xmlns="kaspiShopping" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" date="01.12.2026 14:56" xsi:schemaLocation="kaspiShopping http://kaspi.kz/kaspishopping.xsd">
+<kaspi_catalog xmlns="kaspiShopping" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" date="01.12.2026 15:11" xsi:schemaLocation="kaspiShopping http://kaspi.kz/kaspishopping.xsd">
   <company>Adlur</company>
   <merchantid>5557024</merchantid>
   <offers>
@@ -69,7 +69,7 @@
     <offer sku="776758516">
       <model>Adlur YB-001 расческа-выпрямитель</model>
       <availabilities>
-        <availability available="yes" storeId="PP1" stockCount="170" preOrder="0" />
+        <availability available="yes" storeId="PP1" stockCount="169" preOrder="0" />
       </availabilities>
       <price>7499</price>
     </offer>
@@ -90,7 +90,7 @@
     <offer sku="598630046">
       <model>Adlur YS-001 утюжок</model>
       <availabilities>
-        <availability available="yes" storeId="PP1" stockCount="36" preOrder="5" />
+        <availability available="yes" storeId="PP1" stockCount="35" preOrder="5" />
       </availabilities>
       <price>4999</price>
     </offer>
@@ -104,7 +104,7 @@
     <offer sku="755498789">
       <model>Adlur Электробрашинг YD-001 мультистайлер 38 мм</model>
       <availabilities>
-        <availability available="yes" storeId="PP1" stockCount="170" preOrder="0" />
+        <availability available="yes" storeId="PP1" stockCount="169" preOrder="0" />
       </availabilities>
       <price>9999</price>
     </offer>
@@ -174,7 +174,7 @@
     <offer sku="917614732">
       <model>Adlur держатель FP-001 1 шт, алюминий</model>
       <availabilities>
-        <availability available="yes" storeId="PP1" stockCount="55" preOrder="0" />
+        <availability available="yes" storeId="PP1" stockCount="54" preOrder="0" />
       </availabilities>
       <price>1999</price>
     </offer>
@@ -188,7 +188,7 @@
     <offer sku="652121510">
       <model>Adlur для овощей и фруктов EW-001, лезвие: нержавеющая сталь 1 шт</model>
       <availabilities>
-        <availability available="yes" storeId="PP1" stockCount="127" preOrder="0" />
+        <availability available="yes" storeId="PP1" stockCount="126" preOrder="0" />
       </availabilities>
       <price>999</price>
     </offer>
@@ -335,7 +335,7 @@
     <offer sku="127895532">
       <model>Adlur ночник T-001, пластик</model>
       <availabilities>
-        <availability available="yes" storeId="PP1" stockCount="168" preOrder="0" />
+        <availability available="yes" storeId="PP1" stockCount="167" preOrder="0" />
       </availabilities>
       <price>999</price>
     </offer>
@@ -475,7 +475,7 @@
     <offer sku="802184858">
       <model>Adlur придверный коврик 60x90 см, VV-001 VV-001</model>
       <availabilities>
-        <availability available="yes" storeId="PP1" stockCount="264" preOrder="0" />
+        <availability available="yes" storeId="PP1" stockCount="263" preOrder="0" />
       </availabilities>
       <price>4990</price>
     </offer>
@@ -552,7 +552,7 @@
     <offer sku="859122152">
       <model>Adlur тряпка D-001 50 шт, микрофибра</model>
       <availabilities>
-        <availability available="yes" storeId="PP1" stockCount="91" preOrder="0" />
+        <availability available="yes" storeId="PP1" stockCount="90" preOrder="0" />
       </availabilities>
       <price>2890</price>
     </offer>
@@ -741,7 +741,7 @@
     <offer sku="783204830">
       <model>Многофункциональный штатив Adlur VS-001 черный</model>
       <availabilities>
-        <availability available="yes" storeId="PP1" stockCount="66" preOrder="0" />
+        <availability available="yes" storeId="PP1" stockCount="65" preOrder="0" />
       </availabilities>
       <price>3690</price>
     </offer>
@@ -916,7 +916,7 @@
     <offer sku="544394687">
       <model>Термокружка Adlur O-001 0.45 л молочный</model>
       <availabilities>
-        <availability available="yes" storeId="PP1" stockCount="76" preOrder="0" />
+        <availability available="yes" storeId="PP1" stockCount="75" preOrder="0" />
       </availabilities>
       <price>2240</price>
     </offer>
