@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<kaspi_catalog xmlns="kaspiShopping" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" date="02.12.2026 22:29" xsi:schemaLocation="kaspiShopping http://kaspi.kz/kaspishopping.xsd">
+<kaspi_catalog xmlns="kaspiShopping" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" date="02.12.2026 22:44" xsi:schemaLocation="kaspiShopping http://kaspi.kz/kaspishopping.xsd">
   <company>Adlur</company>
   <merchantid>5557024</merchantid>
   <offers>
@@ -90,7 +90,7 @@
     <offer sku="598630046">
       <model>Adlur YS-001 утюжок</model>
       <availabilities>
-        <availability available="yes" storeId="PP1" stockCount="15" preOrder="5" />
+        <availability available="yes" storeId="PP1" stockCount="14" preOrder="5" />
       </availabilities>
       <price>4999</price>
     </offer>
@@ -258,7 +258,7 @@
     <offer sku="484097516">
       <model>Adlur комплект ковриков V-001 120x50 см, вспененный ПВХ</model>
       <availabilities>
-        <availability available="yes" storeId="PP1" stockCount="89" preOrder="0" />
+        <availability available="yes" storeId="PP1" stockCount="88" preOrder="0" />
       </availabilities>
       <price>4999</price>
     </offer>
@@ -531,7 +531,7 @@
     <offer sku="114873636">
       <model>Adlur триммер для бровей WMN-01</model>
       <availabilities>
-        <availability available="yes" storeId="PP1" stockCount="173" preOrder="0" />
+        <availability available="yes" storeId="PP1" stockCount="172" preOrder="0" />
       </availabilities>
       <price>1799</price>
     </offer>
@@ -881,7 +881,7 @@
     <offer sku="468839736">
       <model>Сетевой фильтр LL-001 3 м</model>
       <availabilities>
-        <availability available="yes" storeId="PP1" stockCount="45" preOrder="0" />
+        <availability available="yes" storeId="PP1" stockCount="44" preOrder="0" />
       </availabilities>
       <price>3290</price>
     </offer>
