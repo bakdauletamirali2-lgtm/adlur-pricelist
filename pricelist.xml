@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<kaspi_catalog xmlns="kaspiShopping" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" date="05.12.2026 21:30" xsi:schemaLocation="kaspiShopping http://kaspi.kz/kaspishopping.xsd">
+<kaspi_catalog xmlns="kaspiShopping" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" date="05.12.2026 21:45" xsi:schemaLocation="kaspiShopping http://kaspi.kz/kaspishopping.xsd">
   <company>Adlur</company>
   <merchantid>5557024</merchantid>
   <offers>
@@ -132,7 +132,7 @@
     <offer sku="625524939">
       <model>Adlur вешалка настенная FD-001 55х3 см, металл</model>
       <availabilities>
-        <availability available="yes" storeId="PP1" stockCount="166" preOrder="12" />
+        <availability available="yes" storeId="PP1" stockCount="165" preOrder="12" />
       </availabilities>
       <price>3699</price>
     </offer>
@@ -335,7 +335,7 @@
     <offer sku="127895532">
       <model>Adlur ночник T-001, пластик</model>
       <availabilities>
-        <availability available="yes" storeId="PP1" stockCount="112" preOrder="0" />
+        <availability available="yes" storeId="PP1" stockCount="111" preOrder="0" />
       </availabilities>
       <price>999</price>
     </offer>
@@ -468,7 +468,7 @@
     <offer sku="518754102">
       <model>Adlur придверный коврик 60x90 см, MM-001 MM-001</model>
       <availabilities>
-        <availability available="yes" storeId="PP1" stockCount="11" preOrder="0" />
+        <availability available="yes" storeId="PP1" stockCount="10" preOrder="0" />
       </availabilities>
       <price>4990</price>
     </offer>
@@ -580,7 +580,7 @@
     <offer sku="799607896">
       <model>Adlur щетка JB-001 1 шт, нейлон, резина, пластик</model>
       <availabilities>
-        <availability available="yes" storeId="PP1" stockCount="96" preOrder="0" />
+        <availability available="yes" storeId="PP1" stockCount="95" preOrder="0" />
       </availabilities>
       <price>999</price>
     </offer>
@@ -636,7 +636,7 @@
     <offer sku="948845301">
       <model>Бутылочка Adlur антиколиковая SF-001 280 мл прозрачный</model>
       <availabilities>
-        <availability available="yes" storeId="PP1" stockCount="20" preOrder="0" />
+        <availability available="yes" storeId="PP1" stockCount="19" preOrder="0" />
       </availabilities>
       <price>2990</price>
     </offer>
@@ -741,7 +741,7 @@
     <offer sku="783204830">
       <model>Многофункциональный штатив Adlur VS-001 черный</model>
       <availabilities>
-        <availability available="yes" storeId="PP1" stockCount="22" preOrder="0" />
+        <availability available="yes" storeId="PP1" stockCount="21" preOrder="0" />
       </availabilities>
       <price>3690</price>
     </offer>
@@ -797,7 +797,7 @@
     <offer sku="205449890">
       <model>Ниблер Adlur QI-001 бежевый</model>
       <availabilities>
-        <availability available="yes" storeId="PP1" stockCount="55" preOrder="0" />
+        <availability available="yes" storeId="PP1" stockCount="54" preOrder="0" />
       </availabilities>
       <price>1490</price>
     </offer>
@@ -832,7 +832,7 @@
     <offer sku="250516997">
       <model>Поильник с трубочкой Adlur N-001, 300 мл, пластик/силикон</model>
       <availabilities>
-        <availability available="yes" storeId="PP1" stockCount="55" preOrder="0" />
+        <availability available="yes" storeId="PP1" stockCount="56" preOrder="0" />
       </availabilities>
       <price>2599</price>
     </offer>
@@ -846,7 +846,7 @@
     <offer sku="844075027">
       <model>Поильник с трубочкой Adlur Q-001, 300 мл, пластик/силикон</model>
       <availabilities>
-        <availability available="yes" storeId="PP1" stockCount="167" preOrder="0" />
+        <availability available="yes" storeId="PP1" stockCount="166" preOrder="0" />
       </availabilities>
       <price>2599</price>
     </offer>
