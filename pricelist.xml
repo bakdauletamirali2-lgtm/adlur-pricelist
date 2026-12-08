@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<kaspi_catalog xmlns="kaspiShopping" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" date="07.12.2026 11:35" xsi:schemaLocation="kaspiShopping http://kaspi.kz/kaspishopping.xsd">
+<kaspi_catalog xmlns="kaspiShopping" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" date="08.12.2026 10:46" xsi:schemaLocation="kaspiShopping http://kaspi.kz/kaspishopping.xsd">
   <company>Adlur</company>
   <merchantid>5557024</merchantid>
   <offers>
@@ -55,7 +55,7 @@
     <offer sku="457632442">
       <model>Adlur TY-001 5 В</model>
       <availabilities>
-        <availability available="yes" storeId="PP1" stockCount="91" preOrder="0" />
+        <availability available="yes" storeId="PP1" stockCount="90" preOrder="0" />
       </availabilities>
       <price>4999</price>
     </offer>
@@ -69,14 +69,14 @@
     <offer sku="776758516">
       <model>Adlur YB-001 расческа-выпрямитель</model>
       <availabilities>
-        <availability available="yes" storeId="PP1" stockCount="167" preOrder="0" />
+        <availability available="yes" storeId="PP1" stockCount="166" preOrder="0" />
       </availabilities>
       <price>7499</price>
     </offer>
     <offer sku="637157099">
       <model>Adlur YF-001 расческа-выпрямитель 27Вт</model>
       <availabilities>
-        <availability available="yes" storeId="PP1" stockCount="292" preOrder="15" />
+        <availability available="yes" storeId="PP1" stockCount="291" preOrder="15" />
       </availabilities>
       <price>4999</price>
     </offer>
@@ -440,14 +440,14 @@
     <offer sku="516292947">
       <model>Adlur полка кухонная GK-001 8 шт, сталь</model>
       <availabilities>
-        <availability available="yes" storeId="PP1" stockCount="89" preOrder="0" />
+        <availability available="yes" storeId="PP1" stockCount="84" preOrder="0" />
       </availabilities>
       <price>9999</price>
     </offer>
     <offer sku="562487386">
       <model>Adlur полка кухонная IB-001 1 шт, сталь</model>
       <availabilities>
-        <availability available="yes" storeId="PP1" stockCount="70" preOrder="0" />
+        <availability available="yes" storeId="PP1" stockCount="65" preOrder="0" />
       </availabilities>
       <price>3990</price>
     </offer>
@@ -594,7 +594,7 @@
     <offer sku="108191502">
       <model>Adlur щетка ZM-001 1 шт, нержавеющая сталь</model>
       <availabilities>
-        <availability available="yes" storeId="PP1" stockCount="79" preOrder="0" />
+        <availability available="yes" storeId="PP1" stockCount="74" preOrder="0" />
       </availabilities>
       <price>990</price>
     </offer>
@@ -916,14 +916,14 @@
     <offer sku="544394687">
       <model>Термокружка Adlur O-001 0.45 л молочный</model>
       <availabilities>
-        <availability available="yes" storeId="PP1" stockCount="43" preOrder="0" />
+        <availability available="yes" storeId="PP1" stockCount="42" preOrder="0" />
       </availabilities>
       <price>2240</price>
     </offer>
     <offer sku="925426426">
       <model>Термокружка Adlur OJ-001 0.45 л коричневый</model>
       <availabilities>
-        <availability available="yes" storeId="PP1" stockCount="198" preOrder="0" />
+        <availability available="yes" storeId="PP1" stockCount="197" preOrder="0" />
       </availabilities>
       <price>2240</price>
     </offer>
