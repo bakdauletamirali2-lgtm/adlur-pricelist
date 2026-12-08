@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<kaspi_catalog xmlns="kaspiShopping" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" date="08.12.2026 22:22" xsi:schemaLocation="kaspiShopping http://kaspi.kz/kaspishopping.xsd">
+<kaspi_catalog xmlns="kaspiShopping" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" date="08.12.2026 22:37" xsi:schemaLocation="kaspiShopping http://kaspi.kz/kaspishopping.xsd">
   <company>Adlur</company>
   <merchantid>5557024</merchantid>
   <offers>
@@ -55,7 +55,7 @@
     <offer sku="457632442">
       <model>Adlur TY-001 5 В</model>
       <availabilities>
-        <availability available="yes" storeId="PP1" stockCount="90" preOrder="0" />
+        <availability available="yes" storeId="PP1" stockCount="89" preOrder="0" />
       </availabilities>
       <price>4999</price>
     </offer>
@@ -251,7 +251,7 @@
     <offer sku="061180989">
       <model>Adlur комплект ковриков UU-001 120x50 см, вспененный ПВХ</model>
       <availabilities>
-        <availability available="yes" storeId="PP1" stockCount="173" preOrder="0" />
+        <availability available="yes" storeId="PP1" stockCount="172" preOrder="0" />
       </availabilities>
       <price>4999</price>
     </offer>
@@ -314,7 +314,7 @@
     <offer sku="410126344">
       <model>Adlur набор для тела, универсальное черный 2 шт</model>
       <availabilities>
-        <availability available="yes" storeId="PP1" stockCount="159" preOrder="0" />
+        <availability available="yes" storeId="PP1" stockCount="158" preOrder="0" />
       </availabilities>
       <price>2990</price>
     </offer>
@@ -335,7 +335,7 @@
     <offer sku="127895532">
       <model>Adlur ночник T-001, пластик</model>
       <availabilities>
-        <availability available="yes" storeId="PP1" stockCount="81" preOrder="0" />
+        <availability available="yes" storeId="PP1" stockCount="79" preOrder="0" />
       </availabilities>
       <price>999</price>
     </offer>
@@ -916,7 +916,7 @@
     <offer sku="544394687">
       <model>Термокружка Adlur O-001 0.45 л молочный</model>
       <availabilities>
-        <availability available="yes" storeId="PP1" stockCount="39" preOrder="0" />
+        <availability available="yes" storeId="PP1" stockCount="38" preOrder="0" />
       </availabilities>
       <price>2240</price>
     </offer>
