@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<kaspi_catalog xmlns="kaspiShopping" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" date="08.12.2026 22:37" xsi:schemaLocation="kaspiShopping http://kaspi.kz/kaspishopping.xsd">
+<kaspi_catalog xmlns="kaspiShopping" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" date="08.12.2026 22:52" xsi:schemaLocation="kaspiShopping http://kaspi.kz/kaspishopping.xsd">
   <company>Adlur</company>
   <merchantid>5557024</merchantid>
   <offers>
@@ -643,7 +643,7 @@
     <offer sku="453345987">
       <model>Бутылочка Adlur стеклянная 240 мл коричневый</model>
       <availabilities>
-        <availability available="yes" storeId="PP1" stockCount="7" preOrder="0" />
+        <availability available="yes" storeId="PP1" stockCount="6" preOrder="0" />
       </availabilities>
       <price>2990</price>
     </offer>
@@ -916,7 +916,7 @@
     <offer sku="544394687">
       <model>Термокружка Adlur O-001 0.45 л молочный</model>
       <availabilities>
-        <availability available="yes" storeId="PP1" stockCount="38" preOrder="0" />
+        <availability available="yes" storeId="PP1" stockCount="39" preOrder="0" />
       </availabilities>
       <price>2240</price>
     </offer>
