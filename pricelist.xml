@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<kaspi_catalog xmlns="kaspiShopping" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" date="09.12.2026 19:37" xsi:schemaLocation="kaspiShopping http://kaspi.kz/kaspishopping.xsd">
+<kaspi_catalog xmlns="kaspiShopping" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" date="09.12.2026 19:52" xsi:schemaLocation="kaspiShopping http://kaspi.kz/kaspishopping.xsd">
   <company>Adlur</company>
   <merchantid>5557024</merchantid>
   <offers>
@@ -104,7 +104,7 @@
     <offer sku="755498789">
       <model>Adlur Электробрашинг YD-001 мультистайлер 38 мм</model>
       <availabilities>
-        <availability available="yes" storeId="PP1" stockCount="95" preOrder="0" />
+        <availability available="yes" storeId="PP1" stockCount="94" preOrder="0" />
       </availabilities>
       <price>9999</price>
     </offer>
@@ -489,7 +489,7 @@
     <offer sku="069450341">
       <model>Adlur сумка-баул A400 оранжевый 400 л</model>
       <availabilities>
-        <availability available="yes" storeId="PP1" stockCount="217" preOrder="0" />
+        <availability available="yes" storeId="PP1" stockCount="215" preOrder="0" />
       </availabilities>
       <price>2899</price>
     </offer>
@@ -510,7 +510,7 @@
     <offer sku="959270007">
       <model>Adlur тесак DB-001 нож-топорик DB-001, лезвие: нержавеющая сталь 1 шт</model>
       <availabilities>
-        <availability available="yes" storeId="PP1" stockCount="112" preOrder="0" />
+        <availability available="yes" storeId="PP1" stockCount="111" preOrder="0" />
       </availabilities>
       <price>2699</price>
     </offer>
@@ -622,7 +622,7 @@
     <offer sku="547788010">
       <model>Бутылочка Adlur PPSU 300 мл коричневый</model>
       <availabilities>
-        <availability available="yes" storeId="PP1" stockCount="47" preOrder="0" />
+        <availability available="yes" storeId="PP1" stockCount="48" preOrder="0" />
       </availabilities>
       <price>2990</price>
     </offer>
@@ -664,14 +664,14 @@
     <offer sku="538345034">
       <model>Вешалка напольная Adlur DD-001, дерево, 42x175 см, коричневый</model>
       <availabilities>
-        <availability available="yes" storeId="PP1" stockCount="113" preOrder="0" />
+        <availability available="yes" storeId="PP1" stockCount="112" preOrder="0" />
       </availabilities>
       <price>8990</price>
     </offer>
     <offer sku="364251200">
       <model>Вешалка напольная Adlur Inf-09, металл, мрамор, 32x170 см, золотистый</model>
       <availabilities>
-        <availability available="yes" storeId="PP1" stockCount="175" preOrder="12" />
+        <availability available="yes" storeId="PP1" stockCount="176" preOrder="12" />
       </availabilities>
       <price>8990</price>
     </offer>
@@ -699,7 +699,7 @@
     <offer sku="036142439">
       <model>Журнальный столик Adlur 036142439, 40х40x47 см, коричневый</model>
       <availabilities>
-        <availability available="yes" storeId="PP1" stockCount="222" preOrder="0" />
+        <availability available="yes" storeId="PP1" stockCount="221" preOrder="0" />
       </availabilities>
       <price>7999</price>
     </offer>
@@ -720,7 +720,7 @@
     <offer sku="485636421">
       <model>Журнальный столик Adlur Клевер, 60х60x53 см, белый</model>
       <availabilities>
-        <availability available="yes" storeId="PP1" stockCount="187" preOrder="0" />
+        <availability available="yes" storeId="PP1" stockCount="186" preOrder="0" />
       </availabilities>
       <price>16990</price>
     </offer>
@@ -832,7 +832,7 @@
     <offer sku="250516997">
       <model>Поильник с трубочкой Adlur N-001, 300 мл, пластик/силикон</model>
       <availabilities>
-        <availability available="yes" storeId="PP1" stockCount="35" preOrder="0" />
+        <availability available="yes" storeId="PP1" stockCount="36" preOrder="0" />
       </availabilities>
       <price>2599</price>
     </offer>
