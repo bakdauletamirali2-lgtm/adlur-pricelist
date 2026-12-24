@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<kaspi_catalog xmlns="kaspiShopping" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" date="24.12.2026 10:54" xsi:schemaLocation="kaspiShopping http://kaspi.kz/kaspishopping.xsd">
+<kaspi_catalog xmlns="kaspiShopping" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" date="24.12.2026 11:09" xsi:schemaLocation="kaspiShopping http://kaspi.kz/kaspishopping.xsd">
   <company>Adlur</company>
   <merchantid>5557024</merchantid>
   <offers>
@@ -55,14 +55,14 @@
     <offer sku="457632442">
       <model>Adlur TY-001 5 В</model>
       <availabilities>
-        <availability available="yes" storeId="PP1" stockCount="73" preOrder="0" />
+        <availability available="yes" storeId="PP1" stockCount="72" preOrder="0" />
       </availabilities>
       <price>4999</price>
     </offer>
     <offer sku="073957751">
       <model>Adlur WS-001 синий</model>
       <availabilities>
-        <availability available="yes" storeId="PP1" stockCount="113" preOrder="0" />
+        <availability available="yes" storeId="PP1" stockCount="111" preOrder="0" />
       </availabilities>
       <price>2999</price>
     </offer>
@@ -237,7 +237,7 @@
     <offer sku="762882785">
       <model>Adlur комплект для уборки M-001, белый</model>
       <availabilities>
-        <availability available="yes" storeId="PP1" stockCount="44" preOrder="0" />
+        <availability available="yes" storeId="PP1" stockCount="43" preOrder="0" />
       </availabilities>
       <price>9999</price>
     </offer>
