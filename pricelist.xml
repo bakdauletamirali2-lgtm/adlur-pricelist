@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<kaspi_catalog xmlns="kaspiShopping" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" date="25.12.2026 10:30" xsi:schemaLocation="kaspiShopping http://kaspi.kz/kaspishopping.xsd">
+<kaspi_catalog xmlns="kaspiShopping" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" date="25.12.2026 10:46" xsi:schemaLocation="kaspiShopping http://kaspi.kz/kaspishopping.xsd">
   <company>Adlur</company>
   <merchantid>5557024</merchantid>
   <offers>
@@ -251,7 +251,7 @@
     <offer sku="061180989">
       <model>Adlur комплект ковриков UU-001 120x50 см, вспененный ПВХ</model>
       <availabilities>
-        <availability available="yes" storeId="PP1" stockCount="97" preOrder="0" />
+        <availability available="yes" storeId="PP1" stockCount="96" preOrder="0" />
       </availabilities>
       <price>4999</price>
     </offer>
@@ -671,7 +671,7 @@
     <offer sku="364251200">
       <model>Вешалка напольная Adlur Inf-09, металл, мрамор, 32x170 см, золотистый</model>
       <availabilities>
-        <availability available="yes" storeId="PP1" stockCount="158" preOrder="12" />
+        <availability available="yes" storeId="PP1" stockCount="157" preOrder="12" />
       </availabilities>
       <price>8990</price>
     </offer>
@@ -769,7 +769,7 @@
     <offer sku="318168318">
       <model>Набор Adlur WQ-001 пластик голубой, желтый</model>
       <availabilities>
-        <availability available="yes" storeId="PP1" stockCount="164" preOrder="0" />
+        <availability available="yes" storeId="PP1" stockCount="163" preOrder="0" />
       </availabilities>
       <price>4499</price>
     </offer>
